@@ -1,3 +1,4 @@
+``` js
 {
     entities: {
         users: {
@@ -18,7 +19,7 @@
                 first_name: "test1",
                 last_name: "test2",
                 email: "test1test2@io.com"
-            },
+            }
         },
         events: {
             1: {
@@ -52,7 +53,7 @@
                 event_end_date: 2022-09-02,
                 event_start_time: 12:00:00,
                 event_end_time: 23:00:00,
-            },
+            }
         },
         registrations: {
             1: {
