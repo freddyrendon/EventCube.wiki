@@ -1,6 +1,6 @@
 # Users # 
 
-| **Column Name**   | **Data Type** | **Details**               |
+| **Column Name**   | **Data Type** | **Description**               |
 |-------------------|---------------|---------------------------|
 | `id`              | integer       | not null, primary key     |
 | `first_name`      | string        | not null                  |
@@ -14,7 +14,7 @@
 
 # Events # 
 
-| ** Column Name*    | **Data Type** | ** Description **                      |
+| **Column Name**    | **Data Type** | **Description**                      |
 |--------------------|---------------|----------------------------------------|
 | `id`               | integer       | not null, indexed, primary key         |
 | `host_id`          | integer       | not null, indexed, unique, foreign key |
@@ -32,7 +32,7 @@
 
 # Registration # 
 
-| ** Column Name ** | ** Data Type **  | ** Description **               |
+| **Column Name** | **Data Type**  | **Description**               |
 |-------------------|------------------|---------------------------------|
 | `id`              | integer          | not null, indexed, primary key  |
 | `user_id`         | integer          | not null, indexed, foreign key  |
@@ -42,7 +42,7 @@
 
 # likes # 
 
-| ** Column Name ** | ** Data Type **  | ** Description **               |
+| **Column Name** | **Data Type**  | **Description**               |
 |-------------------|------------------|---------------------------------|
 | `id`              | integer          | not null, indexed, primary key  |
 | `user_id`         | integer          | not null, indexed, foreign key  |
@@ -53,7 +53,7 @@
 
 # Categories # 
 
-| ** Column Name **  | ** Data Type ** | ** Description **     |
+| **Column Name**  | **Data Type** | **Description**     |
 |--------------------|-----------------|-----------------------|
 | `id`               | integer         | not null, primary key |
 | `category`         | string          | not null              |
