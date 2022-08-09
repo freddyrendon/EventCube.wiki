@@ -36,7 +36,7 @@
 |-------------------|------------------|---------------------------------|
 | `id`              | integer          | not null, indexed, primary key  |
 | `user_id`         | integer          | not null, indexed, foreign key  |
-| `event id`        | integer          | not null, indexed, foreign key  |
+| `event_id`        | integer          | not null, indexed, foreign key  |
 | `created_at`      | datetime         | not null                        |
 | `uploaded_at`     | datetime         | not null                        |
 
