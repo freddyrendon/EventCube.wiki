@@ -1,9 +1,16 @@
 * `/`
-* HomePage
+> * HomePage
 * `/signup`
-* SignUpForm
+> * SignUpForm
 * `/login`
-* LoginForm
+> * LoginForm
 * `/users/:userId`
-* UsersProfile
-* EventIndex 
+> * UsersProfile
+> * EventIndex 
+> > * EventIndexItem
+* `/events/new`
+> * EventForm
+* `/events/:eventId`
+> * EventShow
+* `/events/:eventId/edit`
+> * EventForm
