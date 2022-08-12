@@ -1,1 +1,9 @@
 * `/`
+* HomePage
+* `/signup`
+* SignUpForm
+* `/login`
+* LoginForm
+* `/users/:userId`
+* UsersProfile
+* EventIndex 
